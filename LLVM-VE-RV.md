@@ -6,7 +6,7 @@
 
 #### OpenMP target offloading flags
 
-`-fopenmp-targets=aurora-nec-veort` enables VH to VE OpenMP target offloading through sotoc (prototype).
+`-fopenmp-targets=aurora-nec-veort` enables VH to VE OpenMP target offloading through [sotoc](https://www.hpc.nec/events/isc-18/aurora-forum/presentations/5_AuroraForum_OpenMP_Offload_Programming_Tim_Cramer.pdf) (prototype).
 
 `-fopenmp-nec-compiler=<COMPILER>` selects the VE compiler to use. COMPILER can be either of `clang|rvclang|ncc`. In case `(rv)clang` are used, note that the clang binary needs to be in the PATH.
 
